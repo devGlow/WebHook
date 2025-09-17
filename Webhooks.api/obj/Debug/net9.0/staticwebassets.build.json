@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "0xd6jk4HpUA55JJyYuBjuB9MHtPoGmOBBG8n/4F8yM4=",
+  "Source": "Webhooks.api",
+  "BasePath": "_content/Webhooks.api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "TO2k0vM8Pz3DiSsUo3UfYPRqbBQco2GHB00GkCuG3wI=",
+  "Source": "WebHookReceiver",
+  "BasePath": "_content/WebHookReceiver",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
